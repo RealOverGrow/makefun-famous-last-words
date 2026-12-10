@@ -1,0 +1,1 @@
+Dave, 4:47 Friday — migrating the billing database is a five-minute job, so I skipped the backup. The invoices are deleting themselves now.
